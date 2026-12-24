@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harar Photo Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header: shop name and menu -->
+  <header>
+    <div class="container header-row">
+      <a class="logo" href="#home">Harar Photo Shop</a>
+      <button id="menuButton" class="menu-button" type="button">Menu</button>
+      <nav id="mainMenu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="home">
+    <div class="container home-row">
+      <div class="home-text">
+        <h1>Photos, prints and frames in one shop.</h1>
+        <p>We take passport photos, family photos and event photos. We also print photos from your phone and make frames.</p>
+        <p class="home-buttons">
+          <a class="button" href="#pricing">See prices</a>
+          <a class="button button-light" href="#contact">Book a photo</a>
+        </p>
+        <p class="small">Open Monday to Saturday, 8:30 AM - 6:30 PM</p>
+      </div>
+      <img class="home-photo" src="images/hero.jpg" alt="Photographer holding a camera">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container two-columns">
+      <img src="images/print.jpg" alt="Hands holding a camera">
+      <div>
+        <h2>About our shop</h2>
+        <p>Harar Photo Shop is a small local shop. We help students, families and small businesses get clear photos without waiting many days.</p>
+        <p>Most prints are ready the same day. Passport photos are ready in about 15 minutes.</p>
+        <ul>
+          <li>Passport and ID photos</li>
+          <li>Photo printing from phone or USB</li>
+          <li>Frames in different sizes</li>
+          <li>Wedding and birthday photos</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section grey">
+    <div class="container">
+      <h2>Our services</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Passport photo</h3>
+          <p>Photo for passport, student ID and job application.</p>
+          <p><strong>From 150 birr</strong></p>
+        </div>
+        <div class="card">
+          <h3>Photo printing</h3>
+          <p>Print photos from your phone, USB or memory card.</p>
+          <p><strong>From 40 birr</strong></p>
+        </div>
+        <div class="card">
+          <h3>Family photo</h3>
+          <p>Studio photo for family, children and graduation.</p>
+          <p><strong>From 800 birr</strong></p>
+        </div>
+        <div class="card">
+          <h3>Event photo</h3>
+          <p>Wedding, birthday and school program photos.</p>
+          <p><strong>Ask in shop</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2>Gallery</h2>
+      <p>Click a button to see one type of photo. Click a photo to see it big.</p>
+
+      <div class="filter-buttons">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="portrait">Portrait</button>
+        <button type="button" class="filter" data-filter="event">Event</button>
+        <button type="button" class="filter" data-filter="camera">Camera</button>
+      </div>
+
+      <div class="gallery">
+        <figure class="photo" data-category="portrait">
+          <img src="images/portrait1.jpg" alt="Portrait of a man">
+          <figcaption>Studio portrait</figcaption>
+        </figure>
+        <figure class="photo" data-category="event">
+          <img src="images/wedding.jpg" alt="Wedding couple">
+          <figcaption>Wedding photo</figcaption>
+        </figure>
+        <figure class="photo" data-category="camera">
+          <img src="images/camera1.jpg" alt="Old camera">
+          <figcaption>Our camera</figcaption>
+        </figure>
+        <figure class="photo" data-category="portrait">
+          <img src="images/portrait2.jpg" alt="Portrait of a woman">
+          <figcaption>Graduation portrait</figcaption>
+        </figure>
+        <figure class="photo" data-category="event">
+          <img src="images/event.jpg" alt="Photographer at an event">
+          <figcaption>Event work</figcaption>
+        </figure>
+        <figure class="photo" data-category="camera">
+          <img src="images/camera2.jpg" alt="Camera on a table">
+          <figcaption>Camera for studio work</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Big photo box, hidden at first -->
+  <div id="lightbox" class="lightbox">
+    <button id="closeLightbox" type="button">Close X</button>
+    <img id="bigPhoto" src="" alt="Big photo">
+    <p id="bigCaption"></p>
+  </div>
+
+  <!-- Pricing and calculator -->
+  <section id="pricing" class="section grey">
+    <div class="container two-columns">
+      <div>
+        <h2>Print prices</h2>
+        <table>
+          <tr><th>Size</th><th>Price for one</th></tr>
+          <tr><td>Small 4x6</td><td>40 birr</td></tr>
+          <tr><td>Medium 5x7</td><td>70 birr</td></tr>
+          <tr><td>Large A4</td><td>150 birr</td></tr>
+          <tr><td>Passport set</td><td>150 birr</td></tr>
+        </table>
+      </div>
+
+      <div class="calculator">
+        <h3>Price calculator</h3>
+        <label for="size">Choose size</label>
+        <select id="size">
+          <option value="40">Small 4x6 - 40 birr</option>
+          <option value="70">Medium 5x7 - 70 birr</option>
+          <option value="150">Large A4 - 150 birr</option>
+        </select>
+
+        <label for="quantity">How many?</label>
+        <input id="quantity" type="number" value="1" min="1">
+
+        <label class="check">
+          <input id="frame" type="checkbox"> Add frame (200 birr each)
+        </label>
+
+        <button id="calculateButton" type="button">Calculate</button>
+        <p id="total">Total: 40 birr</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container two-columns">
+      <div>
+        <h2>Contact us</h2>
+        <p><strong>Address:</strong> Main road, near Haramaya University gate</p>
+        <p><strong>Phone:</strong> 09 12 34 56 78</p>
+        <p><strong>Time:</strong> Monday - Saturday, 8:30 AM - 6:30 PM</p>
+        <p>Send the form and we will call you back.</p>
+      </div>
+
+      <form id="bookingForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" type="text" placeholder="Example: Alemu Bekele">
+
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" placeholder="Example: 0912345678">
+
+        <label for="service">Service</label>
+        <select id="service">
+          <option value="">Choose one</option>
+          <option>Passport photo</option>
+          <option>Photo printing</option>
+          <option>Family photo</option>
+          <option>Event photo</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write what you need"></textarea>
+
+        <button type="submit">Send booking</button>
+        <p id="formMessage"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Harar Photo Shop - Photos, prints and frames.</p>
+      <p class="small">Photos from Unsplash. Website made with HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
